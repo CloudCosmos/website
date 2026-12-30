@@ -31,7 +31,12 @@ CloudCosmos helps teams build practical foundations for Super Intelligence (SI):
 - AI-native engineering workflows, agentic delivery patterns, and reusable internal automation
 
 ## Leadership
-- Manoj Bharadwaj, CEO, Director (USA)
-- Aarti Bharadwaj, COO, Director (USA)
-- Satish P, Country Head, India
-- Roopa R, Director, Operations (India)
+- Manoj, CEO, Director (USA)
+- Aarti, COO, Director (USA)
+- Satish, Country Head, India
+- Roopa, Director, Operations (India)
+- Adam, Technology Advisor (USA)
+
+## Associated Entity
+- [GowriAI](https://gowriai.ventures/)
+  Our associated product and venture platform, building apps and platforms powered by SI / AI. Displayed separately below Partners.

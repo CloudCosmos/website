@@ -601,6 +601,22 @@
       }
     }
 
+    .associated-entity {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 24px;
+    }
+
+    .associated-entity .associated-entity-label {
+      margin-bottom: 10px;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
     @media (max-width: 640px) {
       .page {
         width: min(calc(100% - 24px), var(--max-width));
@@ -679,14 +695,14 @@
 
     const founders = [
       {
-        name: "Manoj Bharadwaj",
+        name: "Manoj",
         role: "CEO, Director (USA)",
         blurb: "Product and technology leader in the United States working across AI, retrieval, software architecture, and company building.",
         image: "/assets/images/manoj-profile.png",
         linkedin: "https://www.linkedin.com/in/manojbharadwaj/"
       },
       {
-        name: "Aarti Bharadwaj",
+        name: "Aarti",
         role: "COO, Director (USA)",
         blurb: "Operations leader in the United States helping shape company direction, relationships, and the broader growth of the business.",
         image: "/assets/images/aarti-profile.png",
@@ -696,21 +712,21 @@
 
     const leadership = [
       {
-        name: "Satish P",
+        name: "Satish",
         role: "Country Head, India",
         blurb: "Leads CloudCosmos operations and execution in India, including the Bengaluru office and local delivery leadership.",
         image: "/assets/images/satish-profile.png",
         linkedin: "https://www.linkedin.com/in/satish-p-95637444/"
       },
       {
-        name: "Roopa R",
+        name: "Roopa",
         role: "Director, Operations (India)",
         blurb: "Leads operational execution in India, helping turn delivery structure and coordination into reliable outcomes.",
         image: "/assets/images/roopa-profile.png",
         linkedin: "https://www.linkedin.com/in/roopa-r-4406ab142/"
       },
       {
-        name: "Adam Young",
+        name: "Adam",
         role: "Technology Advisor (USA)",
         blurb: "Technical advisor in the United States focused on engineering execution, systems design, and product delivery for demanding software programs.",
         image: "/assets/images/adam-profile.png",
@@ -834,6 +850,14 @@
               target="_blank" rel="noopener">Explore Cesta</a>
           </article>
         </div>
+        <aside class="card associated-entity" id="associated-entity" aria-labelledby="associated-entity-title">
+          <div>
+            <p class="associated-entity-label">Associated entity</p>
+            <h3 id="associated-entity-title"><a href="https://gowriai.ventures/" target="_blank" rel="noopener">GowriAI</a></h3>
+            <p>Our associated product and venture platform, building apps and platforms powered by SI / AI.</p>
+          </div>
+          <a class="button button-secondary" href="https://gowriai.ventures/" target="_blank" rel="noopener">Explore GowriAI</a>
+        </aside>
       </section>
 
       <section class="section" id="team" aria-labelledby="team-title">
@@ -846,7 +870,7 @@
         <div class="section-header" style="margin-bottom: 18px;">
           <h2 style="font-size: 1.2rem; letter-spacing: -0.03em;">Founders and Directors</h2>
           <p>
-            Manoj Bharadwaj and Aarti Bharadwaj founded CloudCosmos and continue to lead the company as CEO and COO, based in the United States. They also co-founded
+            Manoj and Aarti founded CloudCosmos and continue to lead the company as CEO and COO, based in the United States. They also co-founded
             <a href="https://gowriai.ventures/" rel="noopener" target="_blank">GowriAI.Ventures</a>, the associated product and venture platform.
           </p>
         </div>
@@ -1016,8 +1040,8 @@
       }
     };
 
-    renderPeopleCsv("/team-members.txt?v=20261111-2", membersGrid);
-    renderPeopleCsv("/alumni-members.txt?v=20261111-2", alumniGrid);
+    renderPeopleCsv("/team-members.txt?v=20261229-first-names", membersGrid);
+    renderPeopleCsv("/alumni-members.txt?v=20261229-first-names", alumniGrid);
 
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>

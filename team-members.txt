@@ -1,16 +1,16 @@
 name,linked-in,title,image
-Bavalpreet Singh,https://www.linkedin.com/in/bavalpreetsinghh/,AI Architect,baval-profile.png
-Jaskaran Singh,https://www.linkedin.com/in/jaskaran-singh-586b8b14a/,Sr AI Engineer,jaskaran-profile.png
-Jashneet Kaur,https://www.linkedin.com/in/jashneet-kaur/,AI Engineer,jashneet-profile.png
-Murilo Bauer,https://www.linkedin.com/in/murilobauer/,Sr Software Engineer,murilo-profile.png
-Veller Bauer,https://www.linkedin.com/in/vellerbauer/,Engineering Manager,veller-profile.png
-Supreeth Shridhar,,Sr AI Engineer,
-Vasanth Kumar,https://www.linkedin.com/in/vasanthkumarn/,Sr Software Engineer,vasanth-profile.png
-Ranjini Iyer,https://www.linkedin.com/in/ranjini-iyer-4b4540237/,AI Engineer,
-Sharadhi Adiga,https://www.linkedin.com/in/sharadhi-adiga/,AI Engineer,sharadhi-profile.png
-Akash Manikantan,,AI Engineer,
-Adriano Groff,https://www.linkedin.com/in/adrianokg/,Sr Software Engineer,adriano-profile.png
+Bavalpreet,https://www.linkedin.com/in/bavalpreetsinghh/,AI Architect,baval-profile.png
+Jaskaran,https://www.linkedin.com/in/jaskaran-singh-586b8b14a/,Sr AI Engineer,jaskaran-profile.png
+Jashneet,https://www.linkedin.com/in/jashneet-kaur/,AI Engineer,jashneet-profile.png
+Murilo,https://www.linkedin.com/in/murilobauer/,Sr Software Engineer,murilo-profile.png
+Veller,https://www.linkedin.com/in/vellerbauer/,Engineering Manager,veller-profile.png
+Supreeth,,Sr AI Engineer,
+Vasanth,https://www.linkedin.com/in/vasanthkumarn/,Sr Software Engineer,vasanth-profile.png
+Ranjini,https://www.linkedin.com/in/ranjini-iyer-4b4540237/,AI Engineer,
+Sharadhi,https://www.linkedin.com/in/sharadhi-adiga/,AI Engineer,sharadhi-profile.png
+Akash,,AI Engineer,
+Adriano,https://www.linkedin.com/in/adrianokg/,Sr Software Engineer,adriano-profile.png
 Ankita,https://www.linkedin.com/in/ankitaintech/,AI Engineer,
-Harvir Singh,https://www.linkedin.com/in/harvir-singh-7579a021a/,AI Engineer,
-Harshita Khandoli,https://www.linkedin.com/in/harshitakhandoli/,AI Engineer,
-Felipe Freitas,https://www.linkedin.com/in/felipesafreitas/,Sr. Software Engineer,felipe-profile.png
+Harvir,https://www.linkedin.com/in/harvir-singh-7579a021a/,AI Engineer,
+Harshita,https://www.linkedin.com/in/harshitakhandoli/,AI Engineer,
+Felipe,https://www.linkedin.com/in/felipesafreitas/,Sr. Software Engineer,felipe-profile.png
