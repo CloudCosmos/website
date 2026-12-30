@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="522" height="88" viewBox="0 0 522 88" role="img" aria-labelledby="title desc">
+  <title id="title">GowriAI Ventures horizontal logo</title>
+  <desc id="desc">Rounded GV mark paired with the GowriAI.Ventures wordmark, matching the site header lockup.</desc>
+  <defs>
+    <style>
+      .mark {
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 23px;
+        font-weight: 700;
+        letter-spacing: -0.04em;
+        fill: #111111;
+      }
+
+      .wordmark {
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 37px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        fill: #111111;
+      }
+    </style>
+  </defs>
+  <rect x="1" y="9" width="70" height="70" rx="18" fill="none" stroke="#111111" stroke-width="2"/>
+  <text x="36" y="53" text-anchor="middle" class="mark">GV</text>
+  <text x="95" y="56" class="wordmark">GowriAI.Ventures</text>
+</svg>
