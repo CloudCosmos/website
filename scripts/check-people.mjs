@@ -34,5 +34,7 @@ const partners = html.split('id="partners"')[1].split('</section>')[0];
 assert.match(partners, /id="associated-entity"/);
 assert.match(partners, /Associated entity/);
 assert.match(partners, /href="https:\/\/gowriai.ventures\/"/);
-assert.match(partners, /class="associated-entity-logo"[^>]+src="\/assets\/images\/gowriai-logo-horizontal.svg"/);
+assert.match(partners, /class="associated-entity-mark"[^>]+src="\/assets\/images\/gowriai-mark.svg"/);
+assert.match(partners, /<span>GowriAI<\/span>/);
+assert.equal(partners.includes('GowriAI.Ventures'), false);
 console.log('CloudCosmos checks passed: first names, preserved profile links, CSV loading, associated entity, and script syntax.');
